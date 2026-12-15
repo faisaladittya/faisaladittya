@@ -70,11 +70,11 @@ Small projects I built while learning Python — each with documentation:
 
 <div align="center">
 
-<a href="https://credentials.academy.itu.int/760b9cb2-cdbc-4c2c-bc31-6e9aa6833144#acc.WyAmKdbc"><img src="assets/itu-certificate.svg" alt="ITU Academy — ICT Accessibility: the key to inclusive communication (8-hour course, completed)" width="800"></a>
+<a href="https://credentials.academy.itu.int/760b9cb2-cdbc-4c2c-bc31-6e9aa6833144#acc.WyAmKdbc"><img src="assets/itu-certificate-v2.svg" alt="ITU Academy — ICT Accessibility: the key to inclusive communication (course completed)" width="800"></a>
 
 </div>
 
-**[ICT Accessibility: the key to inclusive communication](https://credentials.academy.itu.int/760b9cb2-cdbc-4c2c-bc31-6e9aa6833144#acc.WyAmKdbc)** — ITU Academy (International Telecommunication Union), 8-hour online course, completed. ICT accessibility requirements, policies, standards and digital inclusion — technology that everyone can use. Click the badge to verify the credential.
+**[ICT Accessibility: the key to inclusive communication](https://credentials.academy.itu.int/760b9cb2-cdbc-4c2c-bc31-6e9aa6833144#acc.WyAmKdbc)** — ITU Academy (International Telecommunication Union), online course completed. ICT accessibility requirements, policies, standards and digital inclusion — technology that everyone can use. Click the badge to verify the credential.
 
 <h2><img src="assets/headings/working-toward.svg" alt="What I'm Working Toward" width="800"></h2>
 
