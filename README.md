@@ -76,6 +76,14 @@ Small projects I built while learning Python — each with documentation:
 
 **[ICT Accessibility: the key to inclusive communication](https://credentials.academy.itu.int/760b9cb2-cdbc-4c2c-bc31-6e9aa6833144#acc.WyAmKdbc)** — Awarded by **ITU Academy** (International Telecommunication Union) for successfully completing ICT Accessibility: the key to inclusive communication. This achievement recognises understanding of ICT accessibility requirements, policies, standards and digital inclusion — technology that everyone can use. Click the badge to verify the credential.
 
+<div align="center">
+
+<a href="https://badges.parchment.com/public/assertions/Kqjz205zRheUwpz_6mXPng"><img src="assets/open-certificate.svg" alt="OPEN MOOCs — English for Career Development (achievement awarded by OPEN MOOCs)" width="800"></a>
+
+</div>
+
+**[English for Career Development MOOC](https://badges.parchment.com/public/assertions/Kqjz205zRheUwpz_6mXPng)** — Awarded by **OPEN MOOCs** (Online Professional English Network), a program sponsored by the **U.S. Department of State**, for successfully completing English for Career Development. Click the badge to verify the credential.
+
 <h2><img src="assets/headings/working-toward.svg" alt="What I'm Working Toward" width="800"></h2>
 
 - Strengthening my Python fundamentals
