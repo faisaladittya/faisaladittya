@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="80" viewBox="0 0 700 80">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2F81F7"/><stop offset=".5" stop-color="#A371F7"/><stop offset="1" stop-color="#3FB950"/><animate attributeName="x1" values="0;.3;0" dur="4s" repeatCount="indefinite"/><animate attributeName="x2" values="1;1.3;1" dur="4s" repeatCount="indefinite"/></linearGradient>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="clip"><rect x="105" y="8" height="52" width="0"><animate attributeName="width" values="0;470;470;0" keyTimes="0;.35;.9;1" dur="6s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<text x="110" y="46" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="34" font-weight="700" fill="url(#g)" filter="url(#glow)" clip-path="url(#clip)">Hi, I'm Faisal Adittya</text>
+<rect y="18" width="3" height="34" fill="#2F81F7"><animate attributeName="x" values="108;578;578;108" keyTimes="0;.35;.9;1" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<rect x="110" y="62" height="3" rx="2" fill="url(#g)"><animate attributeName="width" values="0;468;468;0" keyTimes="0;.35;.9;1" dur="6s" repeatCount="indefinite"/></rect>
+</svg>
