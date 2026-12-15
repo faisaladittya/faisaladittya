@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="160" viewBox="0 0 700 160" role="img" aria-label="Terminal: whoami — Hi, I'm Faisal Adittya">
+  <defs>
+    <clipPath id="cmdClip">
+      <rect x="52" y="62" height="30" width="0">
+        <animate attributeName="width" values="0;0;92;92;92" keyTimes="0;0.08;0.28;0.92;1" dur="7s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="nameClip">
+      <rect x="52" y="102" height="34" width="0">
+        <animate attributeName="width" values="0;0;0;360;360;360" keyTimes="0;0.08;0.38;0.72;0.92;1" dur="7s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <rect x="6" y="6" width="688" height="148" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+  <rect x="6" y="6" width="688" height="38" rx="14" fill="#161B22"/>
+  <rect x="6" y="30" width="688" height="14" fill="#161B22"/>
+  <line x1="6" y1="44" x2="694" y2="44" stroke="#30363D" stroke-width="1"/>
+  <circle cx="30" cy="25" r="7" fill="#FF5F56"/>
+  <circle cx="54" cy="25" r="7" fill="#FFBD2E"/>
+  <circle cx="78" cy="25" r="7" fill="#27C93F"/>
+  <text x="350" y="31" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8B949E">faisal@github: ~</text>
+  <text x="28" y="84" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" font-weight="700" fill="#3FB950">$</text>
+  <text x="54" y="84" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#E6EDF3" clip-path="url(#cmdClip)">whoami</text>
+  <text x="28" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="25" font-weight="700" fill="#3FB950">&gt;</text>
+  <text x="54" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="25" font-weight="700" fill="#E6EDF3" clip-path="url(#nameClip)">Hi, I'm Faisal Adittya</text>
+  <rect y="106" width="13" height="25" fill="#3FB950">
+    <animate attributeName="x" values="54;54;146;146;54;414;414;54" keyTimes="0;0.08;0.28;0.36;0.38;0.72;0.92;1" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="64;64;64;64;106;106;106;64" keyTimes="0;0.08;0.28;0.36;0.38;0.72;0.92;1" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;0;1;1;0;1" keyTimes="0;0.72;0.78;0.84;0.9;0.96;1" dur="7s" repeatCount="indefinite"/>
+  </rect>
+</svg>
