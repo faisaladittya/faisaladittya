@@ -17,7 +17,11 @@
 <img src="assets/wave-divider.svg" alt="" width="100%">
 </div>
 
-**Computer Science / Cybersecurity** learner building real projects and learning by doing. I founded **HandsOn**, a free learning website making quality education accessible to everyone.
+**A learner who loves to learn — and to teach.**
+
+I don't want education to stay locked inside the pages of a book. I learn by building real things, and I want what I learn to be used in real life — for people, for the environment, and for the living world around us.
+
+That's why I founded **HandsOn**, a completely free learning website where anyone can learn by seeing, doing, and testing themselves — not just reading.
 
 <h2><img src="assets/headings/featured-handson.svg" alt="Featured Project — HandsOn" width="800"></h2>
 
@@ -39,8 +43,8 @@
 <h2><img src="assets/headings/skills-interests.svg" alt="Skills & Interests" width="800"></h2>
 
 - **Languages:** Python, HTML, C programming, CSS, JavaScript
-- **Interests:** Cybersecurity (defensive security), Computer Science, web development, educational technology
-- **Currently learning:** Python programming, cybersecurity fundamentals, how the web works
+- **Interests:** web development, educational technology, learning by building
+- **Currently learning:** Python programming and how the web works
 
 
 <div align="center">
@@ -64,9 +68,8 @@ Small projects I built while learning Python — each with documentation:
 
 <h2><img src="assets/headings/working-toward.svg" alt="What I'm Working Toward" width="800"></h2>
 
-- Strengthening my Python and Computer Science fundamentals
-- Learning defensive cybersecurity step by step
+- Strengthening my Python fundamentals
 - Growing HandsOn so more students can learn for free
-- Building strong Computer Science and cybersecurity foundations through real projects
+- Building real projects that help people learn
 
 > "Learn by doing — hands-on learning, step by step."
