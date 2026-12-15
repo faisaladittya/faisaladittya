@@ -45,7 +45,7 @@
 
 <div align="center">
 
-<img src="assets/built-card.svg" alt="What I've Built — HandsOn, Hey Fai and Python projects" width="800">
+<img src="assets/built-card-v2.svg" alt="What I've Built — HandsOn, Hey Fai and Python projects" width="800">
 
 </div>
 
@@ -59,6 +59,8 @@ Small projects I built while learning Python — each with documentation:
 - [Number Pattern Generator](https://github.com/faisaladittya/number-pattern-generator) — number patterns with input validation
 - [RPG Character Creator](https://github.com/faisaladittya/-rpg-character-creator) — stat validation and visual stat bars
 - [Python PIN Extractor](https://github.com/faisaladittya/-python-pin-extractor) — extracting PIN codes from poem lines
+- [Caesar Cipher Tool](https://github.com/faisaladittya/caesar-cipher-tool) — Caesar cipher encoder and decoder with input validation and uppercase/lowercase support
+- [Budget App](https://github.com/faisaladittya/budget-app) — budget tracking with a Category class, ledger transactions, transfers and a spend chart
 
 <h2><img src="assets/headings/working-toward.svg" alt="What I'm Working Toward" width="800"></h2>
 
