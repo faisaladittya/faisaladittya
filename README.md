@@ -70,7 +70,7 @@ Small projects I built while learning Python — each with documentation:
 
 <div align="center">
 
-<a href="https://credentials.academy.itu.int/760b9cb2-cdbc-4c2c-bc31-6e9aa6833144#acc.WyAmKdbc"><img src="assets/itu-certificate-v3.svg" alt="ITU Academy — ICT Accessibility: the key to inclusive communication (achievement awarded by ITU Academy)" width="800"></a>
+<a href="https://credentials.academy.itu.int/760b9cb2-cdbc-4c2c-bc31-6e9aa6833144#acc.WyAmKdbc"><img src="assets/itu-certificate-v4.svg" alt="ITU Academy — ICT Accessibility: the key to inclusive communication (achievement awarded by ITU Academy)" width="800"></a>
 
 </div>
 
