@@ -39,6 +39,12 @@ Aspiring **Computer Science / Cybersecurity** student from Bangladesh, learning 
 - **Currently learning:** Python programming, cybersecurity fundamentals, how the web works
 
 
+<div align="center">
+
+<img src="assets/built-card.svg" alt="What I've Built — HandsOn, Hey Fai and Python projects" width="800">
+
+</div>
+
 ## 📌 Python Practice Projects
 
 Small projects I built while learning Python — each with documentation:
