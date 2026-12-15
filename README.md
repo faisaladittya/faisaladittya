@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=1500&color=2F81F7&center=true&vCenter=true&width=520&height=50&lines=Hi%2C+I%27m+Faisal+Adittya" alt="Hi, I am Faisal Adittya" width="520" height="50">
+<img src="assets/typing.svg" alt="Typing animation" width="700">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
