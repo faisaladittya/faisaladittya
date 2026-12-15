@@ -1,4 +1,15 @@
-# Hi, I'm Faisal Adittya 👋
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Faisal+Adittya;Computer+Science+%2F+Cybersecurity;Founder+of+HandsOn;Learn+by+doing)](https://github.com/faisaladittya)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
 
 Aspiring **Computer Science / Cybersecurity** student from Bangladesh, learning by building real projects. My goal is to study Computer Science or Cybersecurity at university and use technology to make learning free and accessible for everyone.
 
@@ -21,9 +32,15 @@ Aspiring **Computer Science / Cybersecurity** student from Bangladesh, learning 
 
 ## 🛠️ Skills & Interests
 
-- **Languages:** Python (learning and practising daily), HTML, CSS, JavaScript
+- **Languages:** Python, HTML, C programming, CSS, JavaScript
 - **Interests:** Cybersecurity (defensive security), Computer Science, web development, educational technology
 - **Currently learning:** Python programming, cybersecurity fundamentals, how the web works
+
+<div align="center">
+
+![Faisal Adittya's GitHub stats](https://github-readme-stats.vercel.app/api?username=faisaladittya&show_icons=true&theme=transparent&hide_border=true&hide_rank=true)
+
+</div>
 
 ## 📌 Python Practice Projects
 
