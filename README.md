@@ -38,11 +38,6 @@ Aspiring **Computer Science / Cybersecurity** student from Bangladesh, learning 
 - **Interests:** Cybersecurity (defensive security), Computer Science, web development, educational technology
 - **Currently learning:** Python programming, cybersecurity fundamentals, how the web works
 
-<div align="center">
-
-![Faisal Adittya's GitHub stats](https://github-readme-stats.vercel.app/api?username=faisaladittya&show_icons=true&theme=transparent&hide_border=true&hide_rank=true)
-
-</div>
 
 ## 📌 Python Practice Projects
 
