@@ -17,7 +17,7 @@
 <img src="assets/wave-divider.svg" alt="" width="100%">
 </div>
 
-Aspiring **Computer Science / Cybersecurity** student from Bangladesh, learning by building real projects. My goal is to study Computer Science or Cybersecurity at university and use technology to make learning free and accessible for everyone.
+**Computer Science / Cybersecurity** learner building real projects and learning by doing. I founded **HandsOn**, a free learning website making quality education accessible to everyone.
 
 ## 🚀 Featured Project — HandsOn
 
@@ -65,6 +65,6 @@ Small projects I built while learning Python — each with documentation:
 - Strengthening my Python and Computer Science fundamentals
 - Learning defensive cybersecurity step by step
 - Growing HandsOn so more students can learn for free
-- Preparing for a bachelor's degree in Computer Science / Cybersecurity
+- Building strong Computer Science and cybersecurity foundations through real projects
 
 > "Learn by doing — hands-on learning, step by step."
