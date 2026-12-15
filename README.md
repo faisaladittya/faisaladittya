@@ -22,7 +22,7 @@ Aspiring **Computer Science / Cybersecurity** student from Bangladesh, learning 
 - **1,044 quiz questions** with explanations for wrong answers
 - Hands-on **Lab rooms**, subject-wise **MCQ exams**, and a **Formula Bank**
 - In-page **Python runner** in the Programming Lab
-- Completely free, mobile-first, no sign-up needed to learn
+- Completely free, works on any device, no sign-up needed to learn
 
 👉 Try it: https://handson-learning.pages.dev
 
