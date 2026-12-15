@@ -19,7 +19,7 @@
 
 **Computer Science / Cybersecurity** learner building real projects and learning by doing. I founded **HandsOn**, a free learning website making quality education accessible to everyone.
 
-## 🚀 Featured Project — HandsOn
+<h2><img src="assets/headings/featured-handson.svg" alt="Featured Project — HandsOn" width="800"></h2>
 
 **[HandsOn — Learn by doing](https://handson-learning.pages.dev)** is a free learning website I founded and direct. It is built for students who learn better by seeing and doing, not just reading.
 
@@ -32,11 +32,11 @@
 
 👉 Try it: https://handson-learning.pages.dev
 
-## 🎮 Also Built
+<h2><img src="assets/headings/also-built.svg" alt="Also Built" width="800"></h2>
 
 **[Hey Fai](https://hey-fai.pages.dev)** — a public entertainment website with browser games, calculators, a mood reader, and a 3D city driving game.
 
-## 🛠️ Skills & Interests
+<h2><img src="assets/headings/skills-interests.svg" alt="Skills & Interests" width="800"></h2>
 
 - **Languages:** Python, HTML, C programming, CSS, JavaScript
 - **Interests:** Cybersecurity (defensive security), Computer Science, web development, educational technology
@@ -49,7 +49,7 @@
 
 </div>
 
-## 📌 Python Practice Projects
+<h2><img src="assets/headings/python-projects.svg" alt="Python Practice Projects" width="800"></h2>
 
 Small projects I built while learning Python — each with documentation:
 
@@ -60,7 +60,7 @@ Small projects I built while learning Python — each with documentation:
 - [RPG Character Creator](https://github.com/faisaladittya/-rpg-character-creator) — stat validation and visual stat bars
 - [Python PIN Extractor](https://github.com/faisaladittya/-python-pin-extractor) — extracting PIN codes from poem lines
 
-## 🌱 What I'm Working Toward
+<h2><img src="assets/headings/working-toward.svg" alt="What I'm Working Toward" width="800"></h2>
 
 - Strengthening my Python and Computer Science fundamentals
 - Learning defensive cybersecurity step by step
