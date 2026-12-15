@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2F81F7"><animate attributeName="stop-color" values="#2F81F7;#8957E5;#238636;#F0883E;#2F81F7" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset=".5" stop-color="#8957E5"><animate attributeName="stop-color" values="#8957E5;#238636;#F0883E;#2F81F7;#8957E5" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#238636"><animate attributeName="stop-color" values="#238636;#F0883E;#2F81F7;#8957E5;#238636" dur="8s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+  </defs>
+  <path fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round" d="M0,35 Q125,5 250,35 T500,35 T750,35 T1000,35">
+    <animate attributeName="d" values="M0,35 Q125,5 250,35 T500,35 T750,35 T1000,35;M0,35 Q125,65 250,35 T500,35 T750,35 T1000,35;M0,35 Q125,5 250,35 T500,35 T750,35 T1000,35" dur="4s" repeatCount="indefinite"/>
+  </path>
+  <path fill="none" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round" opacity=".55" d="M0,48 Q125,22 250,48 T500,48 T750,48 T1000,48">
+    <animate attributeName="d" values="M0,48 Q125,22 250,48 T500,48 T750,48 T1000,48;M0,48 Q125,70 250,48 T500,48 T750,48 T1000,48;M0,48 Q125,22 250,48 T500,48 T750,48 T1000,48" dur="4s" begin="-2s" repeatCount="indefinite"/>
+  </path>
+  <g fill="#2F81F7">
+    <circle r="6" cy="35"><animate attributeName="cx" values="-10;1010" dur="5s" repeatCount="indefinite"/><animate attributeName="fill" values="#2F81F7;#8957E5;#238636;#F0883E" dur="5s" repeatCount="indefinite"/></circle>
+    <circle r="4" cy="35" opacity=".7"><animate attributeName="cx" values="-10;1010" dur="5s" begin="-1.6s" repeatCount="indefinite"/><animate attributeName="fill" values="#238636;#F0883E;#2F81F7;#8957E5" dur="5s" repeatCount="indefinite"/></circle>
+    <circle r="4" cy="35" opacity=".7"><animate attributeName="cx" values="-10;1010" dur="5s" begin="-3.3s" repeatCount="indefinite"/><animate attributeName="fill" values="#F0883E;#2F81F7;#8957E5;#238636" dur="5s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
