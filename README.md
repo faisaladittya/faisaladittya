@@ -68,12 +68,14 @@ Small defender tools I built while learning how to stay safe online:
 
 Small projects I built while learning Python — each with documentation:
 
+- [Password Strength Checker](https://github.com/faisaladittya/password-strength-checker) — entropy estimate, common-password detection, crack-time estimate and suggestions, with unit tests
+- [Phishing Link Checker](https://github.com/faisaladittya/phishing-link-checker) — explains why a link looks suspicious without opening it, English and Bengali verdicts, with unit tests
 - [ISBN Validator Debugger](https://github.com/faisaladittya/isbn-validator-debugger) — ISBN-10/13 validation, error handling, check digits
 - [User Configuration Manager](https://github.com/faisaladittya/user-configuration-manager) — add, update, delete and view user settings
 - [Python String Methods Practice](https://github.com/faisaladittya/python-string-methods-practice) — slicing, cleaning, splitting, joining, searching
 - [Number Pattern Generator](https://github.com/faisaladittya/number-pattern-generator) — number patterns with input validation
-- [RPG Character Creator](https://github.com/faisaladittya/-rpg-character-creator) — stat validation and visual stat bars
-- [Python PIN Extractor](https://github.com/faisaladittya/-python-pin-extractor) — extracting PIN codes from poem lines
+- [RPG Character Creator](https://github.com/faisaladittya/rpg-character-creator) — stat validation and visual stat bars
+- [Python PIN Extractor](https://github.com/faisaladittya/python-pin-extractor) — extracting PIN codes from poem lines
 - [Caesar Cipher Tool](https://github.com/faisaladittya/caesar-cipher-tool) — Caesar cipher encoder and decoder with input validation and uppercase/lowercase support
 - [Budget App](https://github.com/faisaladittya/budget-app) — budget tracking with a Category class, ledger transactions, transfers and a spend chart
 
