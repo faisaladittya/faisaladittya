@@ -23,7 +23,7 @@ I don't want education to stay locked inside the pages of a book. I learn by bui
 
 That's why I founded **HandsOn**, a completely free learning website where anyone can learn by seeing, doing, and testing themselves — not just reading.
 
-<h2><img src="assets/headings/featured-handson.svg" alt="Featured Project — HandsOn" width="800"></h2>
+<h2><img src="assets/headings/featured-handson-v2.svg" alt="Featured Project — HandsOn" width="800"></h2>
 
 **[HandsOn — Learn by doing](https://handson-learning.pages.dev)** is a free learning website I founded and direct. It is built for students who learn better by seeing and doing, not just reading.
 
@@ -36,11 +36,11 @@ That's why I founded **HandsOn**, a completely free learning website where anyon
 
 👉 Try it: https://handson-learning.pages.dev
 
-<h2><img src="assets/headings/also-built.svg" alt="Also Built" width="800"></h2>
+<h2><img src="assets/headings/also-built-v2.svg" alt="Also Built" width="800"></h2>
 
 **[Hey Fai](https://hey-fai.pages.dev)** — a public entertainment website with browser games, calculators, a mood reader, and a 3D city driving game.
 
-<h2><img src="assets/headings/skills-interests.svg" alt="Skills & Interests" width="800"></h2>
+<h2><img src="assets/headings/skills-interests-v2.svg" alt="Skills & Interests" width="800"></h2>
 
 - **Languages:** Python, HTML, C programming, CSS, JavaScript
 - **Interests:** web development, educational technology, learning by building
@@ -53,7 +53,7 @@ That's why I founded **HandsOn**, a completely free learning website where anyon
 
 </div>
 
-<h2><img src="assets/headings/python-projects.svg" alt="Python Practice Projects" width="800"></h2>
+<h2><img src="assets/headings/python-projects-v2.svg" alt="Python Practice Projects" width="800"></h2>
 
 Small projects I built while learning Python — each with documentation:
 
@@ -66,7 +66,7 @@ Small projects I built while learning Python — each with documentation:
 - [Caesar Cipher Tool](https://github.com/faisaladittya/caesar-cipher-tool) — Caesar cipher encoder and decoder with input validation and uppercase/lowercase support
 - [Budget App](https://github.com/faisaladittya/budget-app) — budget tracking with a Category class, ledger transactions, transfers and a spend chart
 
-<h2><img src="assets/headings/certificates.svg" alt="Certificates" width="800"></h2>
+<h2><img src="assets/headings/certificates-v2.svg" alt="Certificates" width="800"></h2>
 
 <div align="center">
 
@@ -86,13 +86,13 @@ Small projects I built while learning Python — each with documentation:
 
 <div align="center">
 
-<a href="https://hackersinindia.com/verify?id=HII-INIT26-PART-0247"><img src="assets/init-ctf-certificate.svg" alt="INIT CTF — Certificate of Participation, Hackers In India" width="800"></a>
+<a href="https://hackersinindia.com/verify?id=HII-INIT26-PART-0247"><img src="assets/init-ctf-certificate-v2.svg" alt="INIT CTF — Certificate of Participation, Hackers In India" width="800"></a>
 
 </div>
 
 **[INIT CTF](https://hackersinindia.com/verify?id=HII-INIT26-PART-0247)** — Certificate of Participation from **Hackers In India** for taking part in INIT CTF, a beginner-friendly Capture The Flag competition held online on 14 November 2026. Click the card to verify the certificate.
 
-<h2><img src="assets/headings/working-toward.svg" alt="What I'm Working Toward" width="800"></h2>
+<h2><img src="assets/headings/working-toward-v2.svg" alt="What I'm Working Toward" width="800"></h2>
 
 - Strengthening my Python fundamentals
 - Growing HandsOn so more students can learn for free

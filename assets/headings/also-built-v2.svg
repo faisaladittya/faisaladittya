@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="72" viewBox="0 0 800 72" role="img" aria-label="Also Built">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset=".55" stop-color="#0d1117"/><stop offset="1" stop-color="#111827"/></linearGradient>
+<linearGradient id="aurora" x1="-1" y1="0" x2="0" y2="0">
+<stop offset="0" stop-color="#f472b6"/><stop offset=".5" stop-color="#fb923c"/><stop offset="1" stop-color="#f472b6"/>
+<animate attributeName="x1" values="-1;0;-1" dur="6s" repeatCount="indefinite"/>
+<animate attributeName="x2" values="0;1;0" dur="6s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="orb"><stop offset="0" stop-color="#fb923c" stop-opacity=".55"/><stop offset="1" stop-color="#fb923c" stop-opacity="0"/></radialGradient>
+<clipPath id="clip"><rect x="2" y="4" width="796" height="64" rx="18"/></clipPath>
+</defs>
+<rect x="2" y="4" width="796" height="64" rx="18" fill="url(#bg)"/>
+<g clip-path="url(#clip)">
+<circle cx="700" cy="8" r="90" fill="url(#orb)"><animate attributeName="cx" values="660;740;660" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;1;.7" dur="4.5s" repeatCount="indefinite"/></circle>
+<circle cx="120" cy="72" r="70" fill="url(#orb)" opacity=".6"><animate attributeName="cx" values="90;170;90" dur="11s" repeatCount="indefinite"/></circle>
+<rect x="-260" y="0" width="220" height="72" fill="url(#shine)" transform="skewX(-18)"><animate attributeName="x" values="-300;980;980" keyTimes="0;.55;1" dur="5s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="2" y="4" width="796" height="64" rx="18" fill="none" stroke="url(#aurora)" stroke-width="1.6"><animate attributeName="opacity" values=".55;1;.55" dur="3.6s" repeatCount="indefinite"/></rect>
+<circle cx="36" cy="36" r="25" fill="#0d1117" fill-opacity=".72" stroke="url(#aurora)" stroke-width="1.6"/>
+<g transform="translate(4,4)"><rect x="14" y="22" width="36" height="22" rx="11" fill="none" stroke="#f472b6" stroke-width="3"/><path d="M25 29v8M21 33h8" stroke="#f472b6" stroke-width="3" stroke-linecap="round"/><circle cx="41" cy="30" r="2.5" fill="#f472b6"/><circle cx="46" cy="36" r="2.5" fill="#f472b6"/></g>
+<text x="76" y="45" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#f0f6fc">Also Built</text>
+<rect x="76" y="55" width="120" height="3.5" rx="2" fill="url(#aurora)"><animate attributeName="width" values="70;190;70" dur="4.2s" repeatCount="indefinite"/></rect>
+<circle cx="762" cy="36" r="5" fill="#fb923c"><animate attributeName="r" values="4;7;4" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="2.2s" repeatCount="indefinite"/></circle>
+</svg>
