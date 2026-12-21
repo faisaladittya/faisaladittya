@@ -84,6 +84,14 @@ Small projects I built while learning Python — each with documentation:
 
 **[English for Career Development MOOC](https://badges.parchment.com/public/assertions/Kqjz205zRheUwpz_6mXPng)** — Awarded by **OPEN MOOCs** (Online Professional English Network), a program sponsored by the **U.S. Department of State**, for successfully completing English for Career Development. Click the badge to verify the credential.
 
+<div align="center">
+
+<a href="https://hackersinindia.com/verify?id=HII-INIT26-PART-0247"><img src="assets/init-ctf-certificate.svg" alt="INIT CTF — Certificate of Participation, Hackers In India" width="800"></a>
+
+</div>
+
+**[INIT CTF](https://hackersinindia.com/verify?id=HII-INIT26-PART-0247)** — Certificate of Participation from **Hackers In India** for taking part in INIT CTF, a beginner-friendly Capture The Flag competition held online on 14 November 2026. Click the card to verify the certificate.
+
 <h2><img src="assets/headings/working-toward.svg" alt="What I'm Working Toward" width="800"></h2>
 
 - Strengthening my Python fundamentals

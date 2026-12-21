@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 800 220" role="img" aria-label="INIT CTF certificate of participation, Hackers In India">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"><animate attributeName="stop-color" values="#a855f7;#38bdf8;#a855f7" dur="5s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#38bdf8"><animate attributeName="stop-color" values="#38bdf8;#a855f7;#38bdf8" dur="5s" repeatCount="indefinite"/></stop></linearGradient></defs>
+<rect x="2" y="2" width="796" height="216" rx="24" fill="#0d1117"/><rect x="2" y="2" width="796" height="216" rx="24" fill="none" stroke="url(#g)" stroke-width="2" opacity=".8"/>
+<circle cx="110" cy="110" r="86" fill="#17102a" stroke="url(#g)" stroke-width="2"/>
+<path d="M92 158 V62" stroke="#e9d5ff" stroke-width="7" stroke-linecap="round"/>
+<path d="M92 64 L150 82 L92 102 Z" fill="#a855f7"/>
+<text x="225" y="62" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#c084fc">HACKERS IN INDIA</text>
+<text x="225" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#f0f6fc">INIT CTF</text>
+<text x="225" y="134" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#c9d1d9">Capture The Flag competition · 14 November 2026</text>
+<rect x="225" y="152" width="170" height="34" rx="17" fill="#221238" stroke="#a855f7"/><text x="310" y="174" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#d8b4fe">Participation</text>
+<circle cx="682" cy="42" r="6" fill="#34d399"><animate attributeName="r" values="5;8;5" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.45;1" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="694" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#34d399">VERIFIED</text></svg>
