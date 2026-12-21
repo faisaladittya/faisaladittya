@@ -40,6 +40,17 @@ That's why I founded **HandsOn**, a completely free learning website where anyon
 
 **[Hey Fai](https://hey-fai.pages.dev)** — a public entertainment website with browser games, calculators, a mood reader, and a 3D city driving game.
 
+<h2><img src="assets/headings/security-learning-v2.svg" alt="Security Learning Projects" width="800"></h2>
+
+Small defender tools I built while learning how to stay safe online:
+
+- **[Password Strength Checker](https://github.com/faisaladittya/password-strength-checker)** — entropy estimate, common-password detection and plain-language suggestions. Python CLI + browser demo, with unit tests. Runs fully locally.
+- **[Phishing Link Checker](https://github.com/faisaladittya/phishing-link-checker)** — explains why a link looks suspicious (brand mismatch, shorteners, punycode, `@` decoys) in English and Bengali. The link is never opened.
+
+<h2><img src="assets/headings/web-projects-v2.svg" alt="Web Projects" width="800"></h2>
+
+- **[Quiz App](https://github.com/faisaladittya/quiz-app)** — a complete quiz game in one HTML file: 4 categories, 40 questions, timer, explanations for every answer, best-score saving, mobile-friendly. No libraries.
+
 <h2><img src="assets/headings/skills-interests-v2.svg" alt="Skills & Interests" width="800"></h2>
 
 - **Languages:** Python, HTML, C programming, CSS, JavaScript
