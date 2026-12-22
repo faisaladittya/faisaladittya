@@ -16,10 +16,24 @@ from pathlib import Path
 
 USERNAME = "faisal_adittya"
 PROFILE_URL = f"https://www.freecodecamp.org/{USERNAME}"
-API_URL = (
-    "https://api.freecodecamp.org/api/users/get-public-profile"
-    f"?username={USERNAME}"
-)
+# Verified working 2026-12-22: the endpoint without the "/api" prefix.
+# The older "/api/..." paths return 404; kept as fallbacks in case
+# freeCodeCamp moves the route again.
+API_URLS = [
+    f"https://api.freecodecamp.org/users/get-public-profile?username={USERNAME}",
+    f"https://api.freecodecamp.org/api/users/get-public-profile?username={USERNAME}",
+    "https://api.freecodecamp.org/internal/api/users/get-public-profile"
+    f"?username={USERNAME}",
+]
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Referer": PROFILE_URL,
+}
 README = Path(__file__).resolve().parent.parent / "README.md"
 START = "<!-- FCC:START -->"
 END = "<!-- FCC:END -->"
@@ -28,11 +42,17 @@ LOCAL_TZ = timezone(timedelta(hours=6))
 
 
 def fetch_profile():
-    request = urllib.request.Request(
-        API_URL, headers={"User-Agent": "Mozilla/5.0 (profile-readme-updater)"}
-    )
-    with urllib.request.urlopen(request, timeout=30) as response:
-        return json.load(response)
+    """Try each known endpoint; raise only if every one fails."""
+    errors = []
+    for url in API_URLS:
+        for _attempt in range(2):
+            try:
+                request = urllib.request.Request(url, headers=HEADERS)
+                with urllib.request.urlopen(request, timeout=30) as response:
+                    return json.load(response)
+            except Exception as error:  # try the next endpoint
+                errors.append(f"{url}: {error}")
+    raise RuntimeError("All freeCodeCamp endpoints failed: " + "; ".join(errors))
 
 
 def extract_user(data):
@@ -50,18 +70,21 @@ def extract_user(data):
     raise ValueError("User not found in API response")
 
 
-def current_streak(timestamps_ms, today=None):
+def current_streak(timestamps, today=None):
     """Consecutive practice days ending today (or yesterday).
 
+    Accepts epoch seconds (the API's `calendar` keys) or milliseconds.
     Returns 0 when the streak cannot be derived, so the caller can
     leave the streak out instead of showing a wrong number.
     """
-    if not timestamps_ms:
+    if not timestamps:
         return 0
     days = set()
-    for ts in timestamps_ms:
+    for ts in timestamps:
         try:
-            moment = datetime.fromtimestamp(int(ts) / 1000, tz=LOCAL_TZ)
+            value = int(ts)
+            seconds = value / 1000 if value > 10**11 else value
+            moment = datetime.fromtimestamp(seconds, tz=LOCAL_TZ)
         except (TypeError, ValueError, OSError):
             continue
         days.add(moment.date())
@@ -128,7 +151,10 @@ def main():
         points = user.get("points")
         if not isinstance(points, int) or points <= 0:
             raise ValueError(f"Invalid points value: {points!r}")
-        streak = current_streak(user.get("progressTimestamps") or [])
+        calendar = user.get("calendar") or {}
+        timestamps = list(calendar.keys()) if isinstance(calendar, dict) else []
+        timestamps += user.get("progressTimestamps") or []
+        streak = current_streak(timestamps)
         section = render_section(points, streak)
         original = README.read_text(encoding="utf-8")
         updated = update_readme(original, section)
