@@ -46,6 +46,8 @@ Small defender tools I built while learning how to stay safe online:
 
 - **[Password Strength Checker](https://github.com/faisaladittya/password-strength-checker)** — entropy estimate, common-password detection and plain-language suggestions. Python CLI + browser demo, with unit tests. Runs fully locally.
 - **[Phishing Link Checker](https://github.com/faisaladittya/phishing-link-checker)** — explains why a link looks suspicious (brand mismatch, shorteners, punycode, `@` decoys) in English and Bengali. The link is never opened.
+- **[Hash Identifier](https://github.com/faisaladittya/hash-identifier)** — guesses a hash's likely type (MD5, SHA-256, bcrypt…) from its length and format, and explains why format alone is not proof. Python CLI + browser demo, with unit tests. It never cracks hashes.
+- **[Email Header Checker](https://github.com/faisaladittya/email-header-checker)** — reads pasted email headers to spot fake senders: From/Reply-To mismatch and SPF/DKIM/DMARC results, explained in English and Bengali. Runs fully locally.
 
 <h2><img src="assets/headings/web-projects-v2.svg" alt="Web Projects" width="800"></h2>
 
@@ -70,6 +72,8 @@ Small projects I built while learning Python — each with documentation:
 
 - [Password Strength Checker](https://github.com/faisaladittya/password-strength-checker) — entropy estimate, common-password detection, crack-time estimate and suggestions, with unit tests
 - [Phishing Link Checker](https://github.com/faisaladittya/phishing-link-checker) — explains why a link looks suspicious without opening it, English and Bengali verdicts, with unit tests
+- [Hash Identifier](https://github.com/faisaladittya/hash-identifier) — identifies a hash's likely type from length and format, with unit tests
+- [Email Header Checker](https://github.com/faisaladittya/email-header-checker) — spots fake senders from email headers, English and Bengali verdicts, with unit tests
 - [ISBN Validator Debugger](https://github.com/faisaladittya/isbn-validator-debugger) — ISBN-10/13 validation, error handling, check digits
 - [User Configuration Manager](https://github.com/faisaladittya/user-configuration-manager) — add, update, delete and view user settings
 - [Python String Methods Practice](https://github.com/faisaladittya/python-string-methods-practice) — slicing, cleaning, splitting, joining, searching
