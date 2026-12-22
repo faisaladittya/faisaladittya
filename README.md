@@ -109,6 +109,16 @@ Small projects I built while learning Python — each with documentation:
 
 **[INIT CTF](https://hackersinindia.com/verify?id=HII-INIT26-PART-0247)** — Certificate of Participation from **Hackers In India** for taking part in INIT CTF, a beginner-friendly Capture The Flag competition held online on 14 November 2026. Click the card to verify the certificate.
 
+<!-- FCC:START -->
+## Currently Learning — Every Day, Without a Break
+
+Skill is not built in one big day; it is built by showing up every day, even on the hard days. On [freeCodeCamp](https://www.freecodecamp.org/faisal_adittya) I practise Python and English daily, one lesson at a time.
+
+**22-day unbroken streak** · **378 points earned**
+
+For 22 days in a row I have shown up and practised, without missing a single day. Every one of these 378 points was earned lesson by lesson through consistent daily practice — proof of discipline, not luck. This section updates automatically every day from my [freeCodeCamp profile](https://www.freecodecamp.org/faisal_adittya).
+<!-- FCC:END -->
+
 <h2><img src="assets/headings/working-toward-v2.svg" alt="What I'm Working Toward" width="800"></h2>
 
 - Strengthening my Python fundamentals
