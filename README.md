@@ -28,7 +28,7 @@ That's why I founded **HandsOn**, a completely free learning website where anyon
 
 Skill is not built in one big day; it is built by showing up every day, even on the hard days. On [freeCodeCamp](https://www.freecodecamp.org/faisal_adittya) I practise Python and English daily, one lesson at a time.
 
-### **22-day unbroken streak** · **382 points earned**
+<a href="https://www.freecodecamp.org/faisal_adittya"><img src="assets/freecodecamp-stats.svg" alt="22-day unbroken streak and 382 points earned on freeCodeCamp" width="800"></a>
 
 For 22 days in a row I have shown up and practised, without missing a single day. Every one of these 382 points was earned lesson by lesson through consistent daily practice — proof of discipline, not luck. This section updates automatically every day from my [freeCodeCamp profile](https://www.freecodecamp.org/faisal_adittya).
 <!-- FCC:END -->
