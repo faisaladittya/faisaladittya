@@ -287,6 +287,9 @@ def render_section(points, streak):
             "",
             "I have also completed freeCodeCamp's cybersecurity "
             "video lessons, which carry no points.",
+            "",
+            "The streak and points above update automatically "
+            "every day.",
             END,
         ]
     )

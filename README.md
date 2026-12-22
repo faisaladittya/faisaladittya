@@ -31,6 +31,8 @@ On [freeCodeCamp](https://www.freecodecamp.org/faisal_adittya) I practise **Pyth
 <a href="https://www.freecodecamp.org/faisal_adittya"><img src="assets/freecodecamp-stats.svg" alt="22-day unbroken streak and 382 points earned on freeCodeCamp" width="800"></a>
 
 I have also completed freeCodeCamp's cybersecurity video lessons, which carry no points.
+
+The streak and points above update automatically every day.
 <!-- FCC:END -->
 
 <h2><img src="assets/headings/featured-handson-v2.svg" alt="Featured Project — HandsOn" width="800"></h2>
