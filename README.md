@@ -23,6 +23,16 @@ I don't want education to stay locked inside the pages of a book. I learn by bui
 
 That's why I founded **HandsOn**, a completely free learning website where anyone can learn by seeing, doing, and testing themselves — not just reading.
 
+<!-- FCC:START -->
+<h2><a href="https://www.freecodecamp.org/faisal_adittya"><img src="assets/freecodecamp-banner.svg" alt="Currently Learning — Every Day, Without a Break" width="800"></a></h2>
+
+Skill is not built in one big day; it is built by showing up every day, even on the hard days. On [freeCodeCamp](https://www.freecodecamp.org/faisal_adittya) I practise Python and English daily, one lesson at a time.
+
+### **22-day unbroken streak** · **382 points earned**
+
+For 22 days in a row I have shown up and practised, without missing a single day. Every one of these 382 points was earned lesson by lesson through consistent daily practice — proof of discipline, not luck. This section updates automatically every day from my [freeCodeCamp profile](https://www.freecodecamp.org/faisal_adittya).
+<!-- FCC:END -->
+
 <h2><img src="assets/headings/featured-handson-v2.svg" alt="Featured Project — HandsOn" width="800"></h2>
 
 **[HandsOn — Learn by doing](https://handson-learning.pages.dev)** is a free learning website I founded and direct. It is built for students who learn better by seeing and doing, not just reading.
@@ -58,7 +68,6 @@ Small defender tools I built while learning how to stay safe online:
 - **Languages:** Python, HTML, C programming, CSS, JavaScript
 - **Interests:** web development, educational technology, learning by building
 - **Currently learning:** Python programming and how the web works
-
 
 <div align="center">
 
@@ -108,16 +117,6 @@ Small projects I built while learning Python — each with documentation:
 </div>
 
 **[INIT CTF](https://hackersinindia.com/verify?id=HII-INIT26-PART-0247)** — Certificate of Participation from **Hackers In India** for taking part in INIT CTF, a beginner-friendly Capture The Flag competition held online on 14 November 2026. Click the card to verify the certificate.
-
-<!-- FCC:START -->
-<h2><a href="https://www.freecodecamp.org/faisal_adittya"><img src="assets/freecodecamp-banner.svg" alt="Currently Learning — Every Day, Without a Break" width="800"></a></h2>
-
-Skill is not built in one big day; it is built by showing up every day, even on the hard days. On [freeCodeCamp](https://www.freecodecamp.org/faisal_adittya) I practise Python and English daily, one lesson at a time.
-
-### **22-day unbroken streak** · **382 points earned**
-
-For 22 days in a row I have shown up and practised, without missing a single day. Every one of these 382 points was earned lesson by lesson through consistent daily practice — proof of discipline, not luck. This section updates automatically every day from my [freeCodeCamp profile](https://www.freecodecamp.org/faisal_adittya).
-<!-- FCC:END -->
 
 <h2><img src="assets/headings/working-toward-v2.svg" alt="What I'm Working Toward" width="800"></h2>
 
