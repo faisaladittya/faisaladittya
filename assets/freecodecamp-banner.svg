@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="96" viewBox="0 0 800 96" role="img" aria-label="Currently Learning — Every Day, Without a Break. freeCodeCamp, Python and English daily practice.">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="96" viewBox="0 0 800 96" role="img" aria-label="Currently Learning — Every Day, Without a Break. freeCodeCamp: Python, HTML, English and cybersecurity daily practice.">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset=".55" stop-color="#0d1117"/><stop offset="1" stop-color="#0a1f1c"/></linearGradient>
 <linearGradient id="aurora" x1="-1" y1="0" x2="0" y2="0">
@@ -40,7 +40,7 @@
 </g>
 </g>
 <text x="84" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#f0f6fc">Currently Learning — Every Day, Without a Break</text>
-<text x="84" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#9fb3c8">freeCodeCamp · Python &amp; English — daily practice, earned lesson by lesson</text>
+<text x="84" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#9fb3c8">freeCodeCamp · Python · HTML · English · Cybersecurity</text>
 <rect x="84" y="78" width="150" height="3.5" rx="2" fill="url(#aurora)"><animate attributeName="width" values="90;260;90" dur="4.2s" repeatCount="indefinite"/></rect>
 <circle cx="764" cy="48" r="5" fill="#34d399"><animate attributeName="r" values="4;7.5;4" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="2.2s" repeatCount="indefinite"/></circle>
 </svg>

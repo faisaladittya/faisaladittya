@@ -285,8 +285,8 @@ def render_section(points, streak):
             "",
             "Skill is not built in one big day; it is built by showing up "
             "every day, even on the hard days. On "
-            f"[freeCodeCamp]({PROFILE_URL}) I practise Python and English "
-            "daily, one lesson at a time.",
+            f"[freeCodeCamp]({PROFILE_URL}) I practise Python, HTML, "
+            "English and Cybersecurity daily, one lesson at a time.",
             "",
             f'<a href="{PROFILE_URL}">'
             '<img src="assets/freecodecamp-stats.svg" '
@@ -295,8 +295,10 @@ def render_section(points, streak):
             effort
             + f"Every one of these {points} points was earned lesson by "
             "lesson through consistent daily practice — proof of "
-            "discipline, not luck. This section updates automatically "
-            "every day from my "
+            "discipline, not luck. I have also completed freeCodeCamp's "
+            "cybersecurity video lessons, which carry no points. "
+            "This section updates automatically every day "
+            "from my "
             f"[freeCodeCamp profile]({PROFILE_URL}).",
             END,
         ]
