@@ -26,11 +26,11 @@ That's why I founded **HandsOn**, a completely free learning website where anyon
 <!-- FCC:START -->
 <h2><a href="https://www.freecodecamp.org/faisal_adittya"><img src="assets/freecodecamp-banner-v2.svg" alt="Currently Learning — Every Day, Without a Break" width="800"></a></h2>
 
-Skill is not built in one big day; it is built by showing up every day, even on the hard days. On [freeCodeCamp](https://www.freecodecamp.org/faisal_adittya) I practise Python, HTML, English and Cybersecurity daily, one lesson at a time.
+On [freeCodeCamp](https://www.freecodecamp.org/faisal_adittya) I practise **Python, HTML, English and Cybersecurity** daily.
 
 <a href="https://www.freecodecamp.org/faisal_adittya"><img src="assets/freecodecamp-stats.svg" alt="22-day unbroken streak and 382 points earned on freeCodeCamp" width="800"></a>
 
-For 22 days in a row I have shown up and practised, without missing a single day. Every one of these 382 points was earned lesson by lesson through consistent daily practice — proof of discipline, not luck. I have also completed freeCodeCamp's cybersecurity video lessons, which carry no points. This section updates automatically every day from my [freeCodeCamp profile](https://www.freecodecamp.org/faisal_adittya).
+I have also completed freeCodeCamp's cybersecurity video lessons, which carry no points.
 <!-- FCC:END -->
 
 <h2><img src="assets/headings/featured-handson-v2.svg" alt="Featured Project — HandsOn" width="800"></h2>

@@ -268,13 +268,8 @@ def render_section(points, streak):
             f"{streak}-day unbroken streak and {points} points "
             "earned on freeCodeCamp"
         )
-        effort = (
-            f"For {streak} days in a row I have shown up and practised, "
-            "without missing a single day. "
-        )
     else:
         alt = f"{points} points earned on freeCodeCamp"
-        effort = ""
     return "\n".join(
         [
             START,
@@ -283,23 +278,15 @@ def render_section(points, streak):
             'alt="Currently Learning — Every Day, Without a Break" '
             'width="800"></a></h2>',
             "",
-            "Skill is not built in one big day; it is built by showing up "
-            "every day, even on the hard days. On "
-            f"[freeCodeCamp]({PROFILE_URL}) I practise Python, HTML, "
-            "English and Cybersecurity daily, one lesson at a time.",
+            f"On [freeCodeCamp]({PROFILE_URL}) I practise "
+            "**Python, HTML, English and Cybersecurity** daily.",
             "",
             f'<a href="{PROFILE_URL}">'
             '<img src="assets/freecodecamp-stats.svg" '
             f'alt="{alt}" width="800"></a>',
             "",
-            effort
-            + f"Every one of these {points} points was earned lesson by "
-            "lesson through consistent daily practice — proof of "
-            "discipline, not luck. I have also completed freeCodeCamp's "
-            "cybersecurity video lessons, which carry no points. "
-            "This section updates automatically every day "
-            "from my "
-            f"[freeCodeCamp profile]({PROFILE_URL}).",
+            "I have also completed freeCodeCamp's cybersecurity "
+            "video lessons, which carry no points.",
             END,
         ]
     )
