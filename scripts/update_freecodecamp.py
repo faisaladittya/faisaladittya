@@ -118,14 +118,17 @@ def render_section(points, streak):
     return "\n".join(
         [
             START,
-            "## Currently Learning — Every Day, Without a Break",
+            f'<h2><a href="{PROFILE_URL}">'
+            '<img src="assets/freecodecamp-banner.svg" '
+            'alt="Currently Learning — Every Day, Without a Break" '
+            'width="800"></a></h2>',
             "",
             "Skill is not built in one big day; it is built by showing up "
             "every day, even on the hard days. On "
             f"[freeCodeCamp]({PROFILE_URL}) I practise Python and English "
             "daily, one lesson at a time.",
             "",
-            headline,
+            f"### {headline}",
             "",
             effort
             + f"Every one of these {points} points was earned lesson by "
