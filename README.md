@@ -114,9 +114,9 @@ Small projects I built while learning Python — each with documentation:
 
 Skill is not built in one big day; it is built by showing up every day, even on the hard days. On [freeCodeCamp](https://www.freecodecamp.org/faisal_adittya) I practise Python and English daily, one lesson at a time.
 
-**22-day unbroken streak** · **378 points earned**
+**22-day unbroken streak** · **382 points earned**
 
-For 22 days in a row I have shown up and practised, without missing a single day. Every one of these 378 points was earned lesson by lesson through consistent daily practice — proof of discipline, not luck. This section updates automatically every day from my [freeCodeCamp profile](https://www.freecodecamp.org/faisal_adittya).
+For 22 days in a row I have shown up and practised, without missing a single day. Every one of these 382 points was earned lesson by lesson through consistent daily practice — proof of discipline, not luck. This section updates automatically every day from my [freeCodeCamp profile](https://www.freecodecamp.org/faisal_adittya).
 <!-- FCC:END -->
 
 <h2><img src="assets/headings/working-toward-v2.svg" alt="What I'm Working Toward" width="800"></h2>
