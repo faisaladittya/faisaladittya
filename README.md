@@ -24,7 +24,7 @@ I don't want education to stay locked inside the pages of a book. I learn by bui
 That's why I founded **HandsOn**, a completely free learning website where anyone can learn by seeing, doing, and testing themselves — not just reading.
 
 <!-- FCC:START -->
-<h2><a href="https://www.freecodecamp.org/faisal_adittya"><img src="assets/freecodecamp-banner.svg" alt="Currently Learning — Every Day, Without a Break" width="800"></a></h2>
+<h2><a href="https://www.freecodecamp.org/faisal_adittya"><img src="assets/freecodecamp-banner-v2.svg" alt="Currently Learning — Every Day, Without a Break" width="800"></a></h2>
 
 Skill is not built in one big day; it is built by showing up every day, even on the hard days. On [freeCodeCamp](https://www.freecodecamp.org/faisal_adittya) I practise Python, HTML, English and Cybersecurity daily, one lesson at a time.
 

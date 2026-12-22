@@ -279,7 +279,7 @@ def render_section(points, streak):
         [
             START,
             f'<h2><a href="{PROFILE_URL}">'
-            '<img src="assets/freecodecamp-banner.svg" '
+            '<img src="assets/freecodecamp-banner-v2.svg" '
             'alt="Currently Learning — Every Day, Without a Break" '
             'width="800"></a></h2>',
             "",
