@@ -28,7 +28,7 @@ That's why I founded **HandsOn**, a completely free learning website where anyon
 
 On [freeCodeCamp](https://www.freecodecamp.org/faisal_adittya) I practise **Python, HTML, English and Cybersecurity** daily.
 
-<a href="https://www.freecodecamp.org/faisal_adittya"><img src="assets/freecodecamp-stats.svg" alt="23-day unbroken streak and 387 points earned on freeCodeCamp" width="800"></a>
+<a href="https://www.freecodecamp.org/faisal_adittya"><img src="assets/freecodecamp-stats.svg" alt="23-day unbroken streak and 420 points earned on freeCodeCamp" width="800"></a>
 
 I have also completed freeCodeCamp's cybersecurity video lessons.
 
