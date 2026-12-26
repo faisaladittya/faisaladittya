@@ -98,6 +98,14 @@ Small projects I built while learning Python — each with documentation:
 
 <div align="center">
 
+<a href="https://www.credly.com/badges/44e285e2-624c-4c26-8aae-50a6bec1213c/public_url"><img src="assets/cisco-certificate.svg" alt="Cisco Networking Academy — Introduction to Cybersecurity (verified digital badge)" width="800"></a>
+
+</div>
+
+**[Introduction to Cybersecurity](https://www.credly.com/badges/44e285e2-624c-4c26-8aae-50a6bec1213c/public_url)** — Awarded by **Cisco Networking Academy** for successfully completing Introduction to Cybersecurity. Click the badge to verify the credential on Credly.
+
+<div align="center">
+
 <a href="https://credentials.academy.itu.int/760b9cb2-cdbc-4c2c-bc31-6e9aa6833144#acc.WyAmKdbc"><img src="assets/itu-certificate-v5.svg" alt="ITU Academy — ICT Accessibility: the key to inclusive communication (achievement awarded by ITU Academy)" width="800"></a>
 
 </div>
