@@ -106,7 +106,7 @@ Small projects I built while learning Python — each with documentation:
 
 <div align="center">
 
-<a href="https://certificates.mooc.fi/validate/kket27t10e"><img src="assets/elements-of-ai-certificate.svg" alt="Elements of AI — Introduction to AI, University of Helsinki and MinnaLearn (2 ECTS credits)" width="800"></a>
+<a href="https://certificates.mooc.fi/validate/kket27t10e"><img src="assets/elements-of-ai-certificate-v2.svg" alt="Elements of AI — Introduction to AI, University of Helsinki and MinnaLearn (2 ECTS credits)" width="800"></a>
 
 </div>
 
