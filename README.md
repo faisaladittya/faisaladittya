@@ -98,7 +98,7 @@ Small projects I built while learning Python — each with documentation:
 
 <div align="center">
 
-<a href="https://www.credly.com/badges/44e285e2-624c-4c26-8aae-50a6bec1213c/public_url"><img src="assets/cisco-certificate.svg" alt="Cisco Networking Academy — Introduction to Cybersecurity (verified digital badge)" width="800"></a>
+<a href="https://www.credly.com/badges/44e285e2-624c-4c26-8aae-50a6bec1213c/public_url"><img src="assets/cisco-certificate-v2.svg" alt="Cisco Networking Academy — Introduction to Cybersecurity (verified digital badge)" width="800"></a>
 
 </div>
 
