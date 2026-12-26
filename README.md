@@ -106,6 +106,14 @@ Small projects I built while learning Python — each with documentation:
 
 <div align="center">
 
+<a href="https://certificates.mooc.fi/validate/kket27t10e"><img src="assets/elements-of-ai-certificate.svg" alt="Elements of AI — Introduction to AI, University of Helsinki and MinnaLearn (2 ECTS credits)" width="800"></a>
+
+</div>
+
+**[Elements of AI: Introduction to AI](https://certificates.mooc.fi/validate/kket27t10e)** — Awarded by **University of Helsinki** and **MinnaLearn** for successfully completing the 2 ECTS credits online course Introduction to AI. Click the card to verify the certificate.
+
+<div align="center">
+
 <a href="https://credentials.academy.itu.int/760b9cb2-cdbc-4c2c-bc31-6e9aa6833144#acc.WyAmKdbc"><img src="assets/itu-certificate-v5.svg" alt="ITU Academy — ICT Accessibility: the key to inclusive communication (achievement awarded by ITU Academy)" width="800"></a>
 
 </div>
